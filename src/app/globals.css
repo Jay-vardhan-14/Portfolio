@@ -1,0 +1,83 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+:root {
+  --font-sans: "Plus Jakarta Sans", var(--font-display), ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk";
+  --font-mono: "JetBrains Mono";
+  --color-white: #ffffff;
+  --color-cream: #f5f5e9;
+  --color-gray: #afafaf;
+  --color-light-gray: #f2f2f2;
+  --color-black: #000000;
+  --color-yellow: #ffff50;
+  --color-pink: #ffb8f9;
+  --color-light-blue: #b8e4ff;
+  --color-green: #00bb88;
+}
+
+@layer base {
+  html {
+    background-color: var(--color-white);
+    color: var(--color-black);
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--color-white);
+    color: var(--color-black);
+    font-family: var(--font-display), system-ui, sans-serif;
+    overflow-x: clip;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  ::selection {
+    background-color: #000000;
+    color: #ffff50;
+  }
+}
+
+.font-mono-tech {
+  font-family: var(--font-mono), ui-monospace, SFMono-Regular, monospace;
+}
+
+@keyframes fa-marquee {
+  0% {
+    transform: translate3d(0%, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.animate-fa-marquee {
+  display: flex;
+  width: max-content;
+  animation: fa-marquee 24s linear infinite;
+}
+
+.animate-fa-marquee:hover {
+  animation-play-state: paused;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #000000;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #ffff50;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-fa-marquee {
+    animation: none;
+  }
+}
