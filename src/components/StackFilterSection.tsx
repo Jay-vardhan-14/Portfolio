@@ -118,18 +118,20 @@ export function StackFilterSection() {
               </motion.svg>
 
               {/* Center Spin Button */}
-              <button
-                type="button"
-                onClick={spinRandom}
-                data-magnetic-strength="22"
-                aria-label="Spin stack wheel"
-                className="absolute top-1/2 left-1/2 flex h-20 w-20 -translate-x-1/2 -translate-y-1/2 flex-col items-center justify-center rounded-full bg-black text-white transition-transform hover:scale-105"
-              >
-                <RotateCw className="h-4 w-4 text-[#FFFF50]" />
-                <span className="font-mono-tech mt-1 text-[10px] uppercase tracking-wider text-[#FFFF50]">
-                  Spin
-                </span>
-              </button>
+              <div className="pointer-events-none absolute inset-0 flex items-center justify-center">
+                <button
+                  type="button"
+                  onClick={spinRandom}
+                  data-magnetic-strength="22"
+                  aria-label="Spin stack wheel"
+                  className="pointer-events-auto flex h-20 w-20 flex-col items-center justify-center rounded-full bg-black text-white transition-transform hover:scale-105 sm:h-24 sm:w-24"
+                >
+                  <RotateCw className="h-4 w-4 text-[#FFFF50]" />
+                  <span className="font-mono-tech mt-1 text-[10px] uppercase tracking-wider text-[#FFFF50]">
+                    Spin
+                  </span>
+                </button>
+              </div>
             </div>
           </div>
 
