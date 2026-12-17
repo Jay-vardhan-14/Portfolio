@@ -1,6 +1,7 @@
 "use client";
 
 import Image from "next/image";
+import ethosPortrait from "../../public/jay-vardhan-ethos.png";
 import { motion, useReducedMotion } from "framer-motion";
 import {
   Activity,
@@ -86,7 +87,7 @@ export function StoryScrollSection() {
                   className="relative h-full w-full cursor-default transition-transform duration-300"
                 >
                   <Image
-                    src="/jay-vardhan-ethos.png"
+                    src={ethosPortrait}
                     alt="Jay Vardhan Singh"
                     fill
                     sizes="(max-width: 640px) 420px, (max-width: 1024px) 500px, 580px"
